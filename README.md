@@ -17,23 +17,20 @@
 class Alec:
     school     = "Florida International University"
     degree     = "B.S. Computer Science, Coursework of Mathematical Sciences Minor (Dec 2027)"
-    gpa        = "3.77/4.00"
-    focus      = ["ML engineering", "AI Engineering", "Data Science"]
-    now        = ["AI Engineer Fellow @ Accenture",
-                  "ML Engineer Intern @ CellaMare"]
+    gpa        = "3.80/4.00"
+    focus      = ["Software Engineering", "ML engineering", "AI Engineering", "Data Science"]
+    now        = ["Software Developer @ NASA"]
     long_term  = "PhD: deep learning for medical imaging"
-    dream      = "agentic robots"
 ```
 
-## 🚀 What I'm Building
-
-> **🤖 AI Engineer Fellow · Accenture** *(Break Through Tech AI Studio)*  
-> Legal clause classifier + RAG app · 408 contracts · 99.7% clause preservation · 41 categories
-
-> **🚗 ML Engineer Intern · CellaMare Technology**  
-> AR head-up navigation · CARLA → Unity/Unreal · CUDA perspective warping · Jetson Nano target
 
 ## 📈 Previously
+
+> **🚗 ML Engineer Intern · CellaMare Technology**  
+> AR head-up navigation · CARLA → Unity/Unreal · Jetson Nano target
+
+> **🤖 AI Studio Fellow · Accenture** *(Break Through Tech AI Studio)*  
+> Legal clause classifier · 408 contracts · 99.7% clause preservation · 41 categories
 
 > **📊 Data Scientist Intern · SelectQuote**  
 > XGBoost hurdle model · 74% PR-AUC on 98% class imbalance · 2.8M+ transactions
