@@ -46,7 +46,7 @@ class Alec:
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,html,css,pytorch,sklearn,postgres,mysql,git,github&perline=7" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,html,css,pytorch,sklearn,mysql,git,github&perline=6" alt="Tech stack icons" />
 </p>
 
 ## 📜 Certifications
