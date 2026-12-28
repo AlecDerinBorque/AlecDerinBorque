@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061A40,100:0B3D91&height=180&section=header&text=Alec%20Borque&fontSize=44&fontColor=ffffff&desc=Incoming%20Software%20Intern%20@%20NASA%20Kennedy%20·%20ML%20%26%20AI%20Engineering&descAlignY=68&descSize=16&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061A40,100:0B3D91&height=180&section=header&text=Alec%20Borque&fontSize=44&fontColor=ffffff&desc=Incoming%20Software%20Intern%20@%20NASA%20Kennedy%20·%20ML%20·%20AI%20Engineering&descAlignY=68&descSize=16&animation=fadeIn" width="100%"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Next+up%3A+launch+control+software+at+NASA;Building+RAG+pipelines+for+legal+contracts;CUDA-accelerated+AR+for+cars;Turning+messy+data+into+decisions;Future+PhD%3A+deep+learning+%2B+medical+imaging" alt="Typing SVG" />
@@ -46,7 +46,7 @@ class Alec:
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,pytorch,sklearn,fastapi,flask,postgres,mysql,aws,git,github,unity,unreal&perline=8" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,pytorch,sklearn,postgres,mysql,aws,git,github&perline=6" alt="Tech stack icons" />
 </p>
 
 <p align="center">
