@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:061A40,100:0B3D91&height=180&section=header&text=Alec%20Borque&fontSize=44&fontColor=ffffff&desc=Incoming%20Software%20Intern%20@%20NASA%20Kennedy%20·%20ML%20·%20AI%20Engineering&descAlignY=68&descSize=16&animation=fadeIn" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Next+up%3A+launch+control+software+at+NASA;Building+RAG+pipelines+for+legal+contracts;CUDA-accelerated+AR+for+cars;Turning+messy+data+into+decisions;Future+PhD%3A+deep+learning+%2B+medical+imaging" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Next+up%3A+launch+control+software+at+NASA;Building+RAG+pipelines+for+legal+contracts;Computer+vision+for+AR+cars;Turning+messy+data+into+decisions;Future+PhD%3A+deep+learning+%2B+medical+imaging" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -41,16 +41,12 @@ class Alec:
 > XGBoost hurdle model · 74% PR-AUC on 98% class imbalance · 2.8M+ transactions
 
 > **📚 CS & Math Tutor · FIU Center for Academic Success**  
-> 300+ students · Deep Learning, Calculus I–III, Linear Algebra, Data Structures
+> 300+ students · Deep Learning, Calculus I–III, Linear Algebra, Data Structures, Java OOP
 
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,pytorch,sklearn,postgres,mysql,aws,git,github&perline=6" alt="Tech stack icons" />
-</p>
-
-<p align="center">
-  <code>LangChain</code> <code>Hugging Face</code> <code>XGBoost</code> <code>ChromaDB</code> <code>MLflow</code> <code>CUDA</code> <code>CARLA</code> <code>SQL Server</code> <code>Streamlit</code>
+  <img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,html,css,pytorch,sklearn,postgres,mysql,git,github&perline=7" alt="Tech stack icons" />
 </p>
 
 ## 📜 Certifications
@@ -58,6 +54,7 @@ class Alec:
 <p>
   <img src="https://img.shields.io/badge/IBM-AI%20Agents%20%26%20Agentic%20Workflows-042C53?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM: AI Agents and Agentic Workflows"/>
   <img src="https://img.shields.io/badge/Cornell-ML%20Foundations-791F1F?style=for-the-badge" alt="Cornell: ML Foundations"/>
+  <img src="https://img.shields.io/badge/Scrimba-HTML%20%26%20CSS-5B2A86?style=for-the-badge" alt="Scrimba: HTML and CSS"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,100:061A40&height=100&section=footer" width="100%"/>
