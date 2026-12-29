@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061A40,100:0B3D91&height=180&section=header&text=Alec%20Borque&fontSize=44&fontColor=ffffff&desc=Incoming%20Software%20Intern%20@%20NASA&descAlignY=68&descSize=16&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061A40,100:0B3D91&height=180&section=header&text=Alec%20Borque&fontSize=44&fontColor=ffffff&desc=Incoming%20Software%20Developer%20Intern%20@%20NASA&descAlignY=68&descSize=16&animation=fadeIn" width="100%"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Next+up%3A+launch+control+software+at+NASA;Building+RAG+pipelines+for+legal+contracts;Computer+vision+for+AR+cars;Turning+messy+data+into+decisions;Future+PhD%3A+deep+learning+%2B+medical+imaging" alt="Typing SVG" />
@@ -20,13 +20,13 @@ class Alec:
     degree     = "B.S. Computer Science, Mathematical Sciences minor coursework (Dec 2027)"
     gpa        = "3.80/4.00"
     focus      = ["Software Engineering", "ML Engineering", "AI Engineering", "Data Science"]
-    next_up    = "Software Intern @ NASA (Spring 2027)"
+    next_up    = "Software Developer Intern @ NASA (Spring 2027)"
     long_term  = "PhD: deep learning for medical imaging"
 ```
 
 ## 🚀 Up Next
 
-> **🛰️ Incoming Software Intern · NASA** *(Jan – May 2027)*  
+> **🛰️ Incoming Software Developer Intern · NASA** *(Jan – May 2027)*  
 > Spaceport Command and Control System (SCCS) · Launch control software for the Artemis firing rooms
 
 ## 📈 Experience
