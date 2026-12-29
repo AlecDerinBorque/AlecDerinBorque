@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/alecborque"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:alecborque@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.nasa.gov/kennedy/"><img src="https://img.shields.io/badge/🚀%20NASA%20Kennedy-Spring%202027-0B3D91?style=for-the-badge&labelColor=061A40" alt="NASA Kennedy Space Center, Spring 2027"/></a>
+  <a href="https://www.nasa.gov/"><img src="https://img.shields.io/badge/🚀%20NASA%20Kennedy-Spring%202027-0B3D91?style=for-the-badge&labelColor=061A40" alt="NASA Kennedy Space Center, Spring 2027"/></a>
   <img src="https://img.shields.io/badge/Miami,%20FL-444441?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Miami, FL"/>
   <img src="https://img.shields.io/badge/FIU%20'27-0F6E56?style=for-the-badge&logo=academia&logoColor=white" alt="FIU '27"/>
 </p>
